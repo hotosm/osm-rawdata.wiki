@@ -14,5 +14,5 @@
 
 ### JSON
 
-Coming soon!
+[json](https://github.com/hotosm/osm-rawdata/wiki/json)
 

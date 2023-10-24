@@ -1,18 +1,17 @@
-# [Home](https://github.com/hotosm/osm-rawdata/wiki)
+# [Home](https://github.com/hotosm/osm-fieldwork/wiki)
 
-[Code of Conduct](https://github.com/hotosm/osm-rawdata/wiki/Code-of-Conduct)
+[About](https://github.com/hotosm/osm-fieldwork/wiki/about)
 
-[Contribution](https://github.com/hotosm/osm-rawdata/wiki/Contribution)
+[Postgres](https://github.com/hotosm/osm-fieldwork/wiki/postgres)
 
-# Technical Details
+[YAML](https://github.com/hotosm/osm-fieldwork/wiki/yaml)
 
-## The Configuration files
+[JSON](https://github.com/hotosm/osm-fieldwork/wiki/json)
 
-### YAML
+[Importer](https://github.com/hotosm/osm-fieldwork/wiki/importer)
 
-[yaml](https://github.com/hotosm/osm-rawdata/wiki/yaml)
+[Overture](https://github.com/hotosm/osm-fieldwork/wiki/overture)
 
-### JSON
+[Geofabrik](https://github.com/hotosm/osm-fieldwork/wiki/geofabrik)
 
-[json](https://github.com/hotosm/osm-rawdata/wiki/json)
-
+[API](https://github.com/hotosm/osm-fieldwork/wiki/api)
